@@ -1,6 +1,8 @@
+
+
 # FluentFilters for ASP.NET Core [![Downloads](https://img.shields.io/nuget/dt/FluentFilters.svg)](https://www.nuget.org/packages/FluentFilters/)
 
-ASP.NET Core have ability to register filters globally. It's works great, but sometimes it would be nice to specify conditions for filter execution and FluentFlters will help with this task.
+ASP.NET Core have ability to register filters globally. It's works great, but sometimes it would be nice to specify conditions for filter execution and FluentFilters will help with this task.
 
 ### Install package
 For ASP.NET Core Web Application you should use FluentFilter version 0.3.* and higher. Currently the latest version 0.3.0.
